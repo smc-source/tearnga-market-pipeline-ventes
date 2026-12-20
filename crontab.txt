@@ -1,0 +1,12 @@
+# -----------------------------------------------------------------------------
+# Crontab du pipeline de ventes
+# À installer avec :   crontab -e   puis coller les lignes ci-dessous
+# Format : minute heure jour-du-mois mois jour-de-la-semaine commande
+# Remplacez /home/VOTRE_NOM par votre vrai dossier (commande : echo $HOME)
+# -----------------------------------------------------------------------------
+
+# Production : tous les jours à 6h00
+0 6 * * * /home/VOTRE_NOM/pipeline_ventes/scripts/pipeline.sh >> /home/VOTRE_NOM/pipeline_ventes/logs/cron.log 2>&1
+
+# Démo (vidéo) : toutes les minutes. Retirez le # pour l'activer, remettez-le après.
+# * * * * * /home/VOTRE_NOM/pipeline_ventes/scripts/pipeline.sh >> /home/VOTRE_NOM/pipeline_ventes/logs/cron.log 2>&1

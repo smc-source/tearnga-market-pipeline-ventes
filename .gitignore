@@ -1,0 +1,10 @@
+logs/
+propres/
+rejets/
+archives/
+sauvegardes/
+rapports/
+*.dump
+*.csv
+*.pgpass
+.env
